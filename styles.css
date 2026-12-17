@@ -673,3 +673,7 @@ footer p {
   }
 }
 td .project-link{display:block;width:fit-content;padding:2px 0}
+#typed{border-right:2px solid var(--accent);padding-right:3px;animation:blink .8s step-end infinite}
+@keyframes blink{50%{border-color:transparent}}
+.professional-title{min-height:2em}
+@media(prefers-reduced-motion:reduce){#typed{animation:none;border:0}}

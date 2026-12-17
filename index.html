@@ -18,7 +18,7 @@
         <div class="header-text">
           <span class="header-tag">Looking for Internships</span>
           <h1>Fatima Asghar</h1>
-          <p class="professional-title">CS Student & Full-Stack Web Developer</p>
+          <p class="professional-title" aria-label="CS Student and Full-Stack Web Developer"><span id="typed" aria-hidden="true">Full-Stack Web Developer</span></p>
           <div class="hero-actions">
             <a href="Fatima_Asghar_CV.pdf" download class="cv-btn">⬇ Download CV</a>
             <a href="mailto:fatimaasghar2601@gmail.com" class="cv-btn cv-btn-solid" onclick="copyEmailFallback(event, 'fatimaasghar2601@gmail.com')">✉ Email Me</a>
@@ -298,6 +298,18 @@
     </div>
   </footer>
   <script>
+    const typed=document.getElementById('typed'),roles=['Full-Stack Web Developer','Computer Science Student','Python Developer','Frontend Developer'];
+    if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+      let r=0,n=roles[0].length,del=true;
+      (function tick(){
+        n+=del?-1:1;
+        typed.textContent=roles[r].slice(0,n)||'\u00a0';
+        let wait=del?40:85;
+        if(!del&&n===roles[r].length){del=true;wait=1600}
+        else if(del&&n===0){del=false;r=(r+1)%roles.length;wait=300}
+        setTimeout(tick,wait);
+      })();
+    }
     const revealEls = document.querySelectorAll('[data-reveal]');
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry, i) => {

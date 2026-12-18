@@ -180,6 +180,7 @@ nav ul li a:hover {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   gap: 32px;
+  align-items: start;
 }
 
 .about-card {
@@ -682,3 +683,6 @@ td .project-link{display:block;width:fit-content;padding:2px 0}
 .skill-item{transition:transform .2s,box-shadow .2s}.skill-item:hover{transform:translateY(-3px)}
 tbody tr{transition:transform .2s}tbody tr:hover{transform:translateX(4px)}
 @media(prefers-reduced-motion:reduce){.skill-item,tbody tr{transition:none}}
+
+.about-card { transition: transform .25s ease, box-shadow .25s ease; }
+.about-card:hover { transform: translateY(-4px); }

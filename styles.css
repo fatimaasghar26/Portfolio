@@ -677,3 +677,8 @@ td .project-link{display:block;width:fit-content;padding:2px 0}
 @keyframes blink{50%{border-color:transparent}}
 .professional-title{min-height:2em}
 @media(prefers-reduced-motion:reduce){#typed{animation:none;border:0}}
+
+/* polish */
+.skill-item{transition:transform .2s,box-shadow .2s}.skill-item:hover{transform:translateY(-3px)}
+tbody tr{transition:transform .2s}tbody tr:hover{transform:translateX(4px)}
+@media(prefers-reduced-motion:reduce){.skill-item,tbody tr{transition:none}}
